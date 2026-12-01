@@ -12,8 +12,6 @@ from initialize import initialize
 from python.helpers.dotenv import load_dotenv
 
 
-import utils.transport
-import utils.session
 context: AgentContext = None # type: ignore
 input_lock = threading.Lock()
 
